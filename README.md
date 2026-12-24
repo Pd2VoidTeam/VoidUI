@@ -1,8 +1,15 @@
 # VoidUI
-VoidUI is a UI mod for PAYDAY 2. It features an overhaul of the default HUD  
+VoidUI is a UI mod for PAYDAY 2. It features an overhaul of the default HUD
 
-## Whats new in Version 1.2.9.15 (2024.04.18)
-  - Made the HUD textures look the same regardless of the games texture settings
+## Whats new in Version 1.2.9.16 (2026.12.24)
+  - Attempt at fixing teammate interaction crash
+  - deduplicate _get_time_text by yousef157
+  - Fixed crash returning to main menu by yousef157
+  - Added burst firemode support by yousef157
+  - Added support cheater labels by yousef157
+  - Added custom font compatibility for the Scoreboard by HONOUR AMONGST THIEVES
+  - Fix voice crash by yousef157
+  - Fix invalid interaction text showing RB by yousef157
   - If you have two Void folders in the mods folder, delete the VoidUI folder and restart the game and update though the in game updater
 
 ## Credits
@@ -34,5 +41,5 @@ VoidUI is a UI mod for PAYDAY 2. It features an overhaul of the default HUD
 
     You should have received a copy of the GNU General Public License
     along with this program (LICENSE file). If not, see <http://www.gnu.org/licenses/>.
-	
+
 

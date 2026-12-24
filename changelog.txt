@@ -1,3 +1,13 @@
+Version 1.2.9.16 (2026.12.24)
+   - Attempt at fixing teammate interaction crash
+   - deduplicate _get_time_text by yousef157
+   - Fixed crash returning to main menu by yousef157
+   - Added burst firemode support by yousef157
+   - Added support cheater labels by yousef157
+   - Added custom font compatibility for the Scoreboard by HONOUR AMONGST THIEVES
+   - Fix voice crash by yousef157
+   - Fix invalid interaction text showing RB by yousef157
+
 Version 1.2.9.15 (2024.04.18)
    - Made the HUD textures look the same regardless of the games texture settings
 
@@ -37,7 +47,7 @@ Version 1.2.9.9 (2022.12.06)
 Version 1.2.9.8 (2022.11.29)
  - Added an option to show total downs per day for the Scoreboard
  - Fixed previous bag objective been missing by one by MiamiCenter [*]
- - Added support for Portuguese language (Requires translating) 
+ - Added support for Portuguese language (Requires translating)
 
 Version 1.2.9.7 (2022.09.29)
  - Fixed AI related crash when a new player joins
@@ -59,7 +69,7 @@ Version 1.2.9.3 (2022.09.09)
 Version 1.2.9.2 (2022.08.06)
  - Added Korean localization made by soulls00
  - Hopefully fixed jokers crash
- 
+
 Version 1.2.9.1 (2022.06.10)
  - Added infamy 4 support
 
@@ -134,7 +144,7 @@ Version 1.2 (2018.06.19)
 - Added custom options menu
 - Added joining player panels
 - Added better fade-in animation for loading screens
-- Added Chinese localization made by CoolLKK 
+- Added Chinese localization made by CoolLKK
 - Added the ability to disable the waypoint modifications
 - Added the options to only show hudpanels of player teammates, or dont show them at all
 - Added achievement milestone notifications
@@ -156,13 +166,13 @@ Version 1.2 (2018.06.19)
 - Fixed a crash related to the loading screens and the BeardLib-Editor
 - Fixed the stored health meter for ex-president not working correctly
 - Fixed hint notifications sometimes coloring wrong parts of the text
-- Fixed the player and teammate panels incorrectly showing the player having 0 medicbags when they have no equipment 
+- Fixed the player and teammate panels incorrectly showing the player having 0 medicbags when they have no equipment
 - Fixed the exp bar and tracked achievements on the statspanel being too long on 21:9 monitors
 - Fixed hudpanels always displaying saws if they were low on ammo
 - Fixed the stats panel showing the current song as nothing on music locked heists
 - Scarface's and John Wick's name will be shortened on their hud panels
 - Changed the equiped weapons on drop-in promts to an icon of the weapon
-- Russian translation were remade by Borderkeeper 
+- Russian translation were remade by Borderkeeper
 - Updated the localization files
 
 Version 1.1.2 (2017.12.19)
@@ -187,7 +197,7 @@ Version 1.1.2 (2017.12.19)
 - Fixed the interaction bar length issue when interacting with bugged objects in The Golden Grin Casino
 - Fixed crash related to the secured loot panel and the BeardLib-Editor
 - Fixed the throwable indicator sometimes showing wrong values for ability perk-decks
-- Fixed last interaction appearing while flashed when using the Inverted Flashbang Glare mod 
+- Fixed last interaction appearing while flashed when using the Inverted Flashbang Glare mod
 - Fixed multiple crashes related to jokers
 - Fixed a crash related to the scoreboard and players skill build
 - Fixed a log file error
