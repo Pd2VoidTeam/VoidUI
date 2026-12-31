@@ -226,6 +226,8 @@ if VoidUI.options.enable_objectives then
 			objective_panel:set_x(math.lerp(x, -500, t / TOTAL_T))
 			objective_panel:set_alpha(math.lerp(1, 0, t / TOTAL_T))
 		end
+
+		local objectives_panel = self._hud_panel:child("objectives_panel")
 		objectives_panel:remove(objective_panel)
 	end
 
